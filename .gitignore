@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.vercel
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# Screenshot artifacts from QA iterations
+v*.png
+eatnaked-ref.png

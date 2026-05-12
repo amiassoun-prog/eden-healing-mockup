@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:wearebran.io)",
+      "WebFetch(domain:mdx.so)",
+      "WebFetch(domain:wearebrand.io)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "mcp__plugin_vercel_vercel__deploy_to_vercel",
+      "Bash(vercel --version)",
+      "Bash(vercel whoami *)",
+      "Bash(vercel deploy *)",
+      "mcp__firecrawl__firecrawl_scrape",
+      "Bash(curl -sL -o /tmp/eatnaked.png \"https://storage.googleapis.com/firecrawl-scrape-media/screenshot-a52d782e-7dd3-4fef-8566-568888718c14.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1779137039&Signature=tJKJXwDlp4AJwa7uMprPgN35rLD6TXL2wppr64H3QwBAERyrWQipIyLDs22AKnBOALVZw0G3%2BUWVB3rFgoCOUQmOi24p9MtZElS6AKLvY3ZyRwaeRdIhGDfrtA2QvlWxMQQu9TPreqwe%2F5PapUX2hoJ83n7fWdfMGPyXjGaRXGu0rPD8nVrLGpvOkjI3oeRUd3b2NY9ky%2BN9tpgK6vGIyEIvMWWFmALdLZ%2B8aV3XFFbRt4SQlJi3ue4JomreW%2B1vq07XQMxJ8LuJX9m%2FuZm5jl6fSKu1Gst5%2B6sad%2B%2BhHQ7ZzQTnblMVrXZb9kDsx%2Bt%2FC3wWRhYWpo8cI7HAQQGYew%3D%3D\")",
+      "Read(//tmp/**)",
+      "Bash(vercel alias *)",
+      "Bash(vercel inspect *)",
+      "Bash(curl *)",
+      "Bash(vercel ls *)",
+      "Bash(gh --version)",
+      "Bash(git --version)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
